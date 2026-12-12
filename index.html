@@ -8,14 +8,14 @@
     <link href="/style.css" rel="stylesheet" type="text/css" media="all">
     <style>
       body {
-          margin: 0 15%;
+          margin: 0;
           background-color: #222034;
       }
       .main {
           padding: 20px;
           font-family: Arial, sans-serif;
           background-color: #f2f2f2;
-          margin: 0px 500px;
+          margin: 0 500px;
           text-align: center;
           min-height: 100vh;
           display: flex;
@@ -76,6 +76,39 @@
           height: auto;
           margin: 30px auto;
           transform: scale(1.2, 1.2);
+      }
+      @media (max-width: 1400px) {
+          .main {
+              margin: 0 200px;
+          }
+      }
+      @media (max-width: 1000px) {
+          .main {
+              margin: 0 80px;
+          }
+      }
+      @media (max-width: 600px) {
+          .main {
+              margin: 0 15px;
+              padding: 15px;
+          }
+      
+          .main-image {
+              width: 95%;
+              transform: none;
+          }
+      
+          p {
+              font-size: 18px;
+          }
+      
+          button {
+              font-size: 17px;
+          }
+      
+          .button-container {
+              width: 100%;
+          }
       }
     </style>
   </head>
