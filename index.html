@@ -29,18 +29,31 @@
           text-align: center;
           margin-top: auto;
       }
-      button {
-        cursor: pointer;
-        box-shadow: 2px 2px 5px gray;
-        transition: 0.6s;
-        padding: 7px;
-        font-size: 25px;
+     button {
+          cursor: pointer;
+          padding: 14px 20px;
+          font-size: 21px;
+          font-weight: bold;
+          font-family: Arial, sans-serif;
+          color: white;
+          border: none;
+          border-radius: 8px;
+          box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+          transition: all 0.25s ease;
+      }
+      button:hover {
+          transform: translateY(-4px);
+          box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+      }
+      button:active {
+          transform: translateY(1px) scale(0.98);
+          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
       }
       .button-container {
           display: flex;
           flex-direction: column;
           gap: 18px;
-          width: 220px;
+          width: 350px;
           margin: 0 auto;
       }
       .main-image {
@@ -49,17 +62,17 @@
           max-width: 700px;
           height: auto;
           margin: 30px auto;
+          transform: scale(1.2, 1.2);
       }
     </style>
   </head>
   <body>
-    <h1>Precisely Engineered Necessary Instrument Set</h1>
     <img class="main-image" src="assets/P.E.N.I.S.enlarged.png">
     <p>Loads of useful and COMPLETELY functional tools to help you through your day</p>
     <div class="button-container">
       <button>Check the time! (accurately)</button>
       <button>White people! (canonically)</button>
-      <button>Motivational quotes! (</button>
+      <button>Motivational quotes! (wholesomely)</button>
     </div>
     <p class="footer">©︎ clocktwt inc. 2026-2026 - All rights, lefts, ups and downs reserved</p>
   </body>
