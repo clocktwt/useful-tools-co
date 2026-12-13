@@ -47,12 +47,16 @@ const verbs = [
   "do surgery on",
   "fuck",
   "have sex with",
-  "came out to",
+  "come out to",
   "smash",
   "write fanfics about",
   "juggle",
   "they/them",
-  "fuck"
+  "fuck",
+  "drown",
+  "detonate",
+  "shoot",
+  "get banned on"
 ];
 
 const nouns = [
@@ -105,5 +109,7 @@ const nouns = [
   "inflation porn",
   "my balls",
   "rich old men",
-  "they/them"
+  "they/them",
+  "yaoi",
+  "lesbian"
 ];
