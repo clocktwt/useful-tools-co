@@ -77,7 +77,7 @@ const nouns = [
   "pronouns",
   "pronoun",
   "LED lights",
-  "chartreuse-colored walls"
+  "chartreuse-colored walls",
   "tech CEOs",
   "pornhub"
 ];
