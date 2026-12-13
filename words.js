@@ -78,7 +78,7 @@ const nouns = [
   "food",
   "phone",
   "medicine",
-  "book",
+  "books",
   "pronouns",
   "pronoun",
   "LED lights",
