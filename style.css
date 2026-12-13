@@ -28,6 +28,13 @@ body {
     margin-bottom: 10px;
     padding: 10px;
     font-size: 24px;
+    text-align: center;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+    transform: none;
 }
 
 p {
