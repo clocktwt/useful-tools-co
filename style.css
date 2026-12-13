@@ -100,6 +100,7 @@ h1 {
     font-size: 68px;
     padding-right: 75px;
     padding-left: 75px;
+    margin-top: 110px;
 }
 
 h2 {
@@ -306,7 +307,7 @@ input:focus {
 .main::after {
     content: "";
     position: absolute;
-    top: 10px;
+    top: 0px;
     left: 50%;
     transform: translateX(-50%);
     width: 160px;
