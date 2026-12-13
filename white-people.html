@@ -8,14 +8,21 @@
     <title>P.E.N.I.S. -- White People</title>
 
     <link href="style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
 </head>
 
 <body>
     <div class="main">
 
-        <a href="index.html" class="button back-button" style="font-weight: bold;">← </a>
+        <a href="index.html" class="button back-button">←</a>
 
-        <h1>WPBL</h1>
+        <h1>white people be like</h1>
+
+        <div class="button-container">
+            <button onclick="generateText()">Generate</button>
+        </div>
+
+        <h2 id="generatedText">...</h2>
 
         <p class="footer">
             ©︎ clocktwt inc. 2026-2026 -
@@ -24,9 +31,37 @@
 
     </div>
 
+    <script src="words.js"></script>
     <script>
+        function randomItem(array) {
+            return array[Math.floor(Math.random() * array.length)];
+        }
         
+        function generateText() {
+        
+            const format = Math.floor(Math.random() * 2);
+            let sentence;
+            if (format === 0) {
+        
+                // white people be like lets [verb] [noun] and [verb] [noun]
+        
+                const verb1 = randomItem(verbs);
+                const noun1 = randomItem(nouns);
+                const verb2 = randomItem(verbs);
+                const noun2 = randomItem(nouns);
+                sentence = `white people be like lets ${verb1} ${noun1} and ${verb2} ${noun2}`;
+        
+            } else {
+        
+                // white people be like yeah i [verb] my [noun]
+        
+                const verb = randomItem(verbs);
+                const noun = randomItem(nouns);
+                sentence = `white people be like yeah i ${verb} my ${noun}`;
+            }
+            document.getElementById("generatedText").textContent = sentence;
+        }
     </script>
-
+    
 </body>
 </html>
