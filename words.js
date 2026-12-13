@@ -27,12 +27,17 @@ const verbs = [
   "treat",
   "interview",
   "talk to my family",
-  "got groomed on",
+  "get groomed on",
   "groom",
   "assemble",
   "order",
   "wait for",
-  "don't look at"
+  "don't look at",
+  "neigh",
+  "manipulate",
+  "lie",
+  "masturbate to",
+  "jerk off to"
 ];
 
 const nouns = [
@@ -63,5 +68,16 @@ const nouns = [
   "mansion",
   "school bell",
   "the price tag",
-  "walmart"
+  "walmart",
+  "drawings",
+  "food",
+  "phone",
+  "medicine",
+  "book",
+  "pronouns",
+  "pronoun",
+  "LED lights",
+  "chartreuse-colored walls"
+  "tech CEOs",
+  "pornhub"
 ];
