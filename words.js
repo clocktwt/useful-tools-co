@@ -34,8 +34,7 @@ const verbs = [
   "assemble",
   "order",
   "wait for",
-  "don't look at",
-  "neigh",
+  "avoid looking at",
   "manipulate",
   "lie to",
   "masturbate to",
@@ -87,5 +86,7 @@ const nouns = [
   "pornhub",
   "solid foods",
   "lean",
-  "mom before school"
+  "mom before school",
+  "patients",
+  "friends",
 ];
