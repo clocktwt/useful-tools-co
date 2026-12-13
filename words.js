@@ -7,6 +7,8 @@ const verbs = [
   "enjoy",
   "drink",
   "eat",
+  "smell",
+  "lick",
   "do drugs with",
   "get upset at",
   "play wordle with",
