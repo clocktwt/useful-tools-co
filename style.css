@@ -67,9 +67,19 @@ button:disabled {
 }
 
 .copy-hint {
-    font-size: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-size: 21px;
     color: #999999;
     opacity: 0.8;
+}
+
+.copy-hint img {
+    width: 21px;
+    height: 21px;
+    object-fit: contain;
 }
 
 .generated-container:hover .copy-hint {
