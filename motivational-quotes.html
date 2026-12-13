@@ -27,23 +27,6 @@
             </span>
         </div>
 
-        <div class="format-options">
-            <label>
-                <input type="checkbox" id="format1" checked>
-                ... lets [verb] [noun] and [verb] [noun]
-            </label>
-
-            <label>
-                <input type="checkbox" id="format2" checked>
-                ... yeah i [verb] my [noun]
-            </label>
-
-            <label>
-                <input type="checkbox" id="format3" checked>
-                ... "[verb] your [noun]"
-            </label>
-        </div>
-
         <div class="button-container">
             <button onclick="generateText()">Generate</button>
             <button class="save-button" onclick="saveImage()">Save as image</button>
@@ -56,7 +39,7 @@
 
     </div>
 
-    <script src="words.js"></script>
+    <script src="words-motivational.js"></script>
 
     <script>
         function randomItem(array) {
@@ -65,45 +48,51 @@
 
         function generateText() {
 
+            const noun = () => randomItem(nouns);
+            const verb = () => randomItem(verbs);
+            const situation = () => randomItem(situations);
+
             const formats = [
-                document.getElementById("format1").checked,
-                document.getElementById("format2").checked,
-                document.getElementById("format3").checked
+
+                // Situation + verb + noun
+                () => `when ${situation()}, ${verb()} ${noun()}`,
+
+                // Verb + noun + verb
+                () => `${verb()} ${noun()}. ${verb()}.`,
+
+                // Noun + verb + situation
+                () => `${noun()} ${verb()} when ${situation()}`,
+
+                // Situation + noun
+                () => `remember: ${situation()} means ${noun()}`,
+
+                // Verb + noun
+                () => `${verb()} ${noun()}.`,
+
+                // Noun + noun + verb
+                () => `${noun()} ${noun()}. ${verb()}.`,
+
+                // Situation + verb
+                () => `if ${situation()}, ${verb()}`,
+
+                // Verb + noun + noun
+                () => `${verb()} ${noun()}, not ${noun()}`,
+
+                // Noun + verb + noun
+                () => `${noun()} ${verb()} ${noun()}`,
+
+                // Situation + verb + noun + verb
+                () => `when ${situation()}, ${verb()} ${noun()} and ${verb()}`
+
             ];
 
-            const enabledFormats = formats
-                .map((enabled, index) => enabled ? index : -1)
-                .filter(index => index !== -1);
-
-            if (enabledFormats.length === 0) {
+            if (!nouns.length || !verbs.length || !situations.length) {
                 document.getElementById("generatedText").textContent =
-                    "enable at least one format";
+                    "fill up words-motivational.js first!";
                 return;
             }
 
-            const format = randomItem(enabledFormats);
-            let sentence;
-
-            if (format === 0) {
-                const verb1 = randomItem(verbsQ1);
-                const noun1 = randomItem(nounsQ1);
-                const verb2 = randomItem(verbsQ1);
-                const noun2 = randomItem(nounsQ1);
-
-                sentence = `white people be like lets ${verb1} ${noun1} and ${verb2} ${noun2}`;
-
-            } else if (format === 1) {
-                const verb = randomItem(verbsQ2);
-                const noun = randomItem(nounsQ2);
-
-                sentence = `white people be like yeah i ${verb} my ${noun}`;
-
-            } else {
-                const verb = randomItem(verbsQ3);
-                const noun = randomItem(nounsQ3);
-
-                sentence = `white people be like "${verb} your ${noun}"`;
-            }
+            const sentence = randomItem(formats)();
 
             document.getElementById("generatedText").textContent = sentence;
         }
@@ -111,11 +100,13 @@
         async function copyText() {
             const text = document.getElementById("generatedText").textContent;
             const hint = document.querySelector(".copy-hint");
-        
+
+            if (!text || text === "...") return;
+
             try {
                 await navigator.clipboard.writeText(text);
                 hint.innerHTML = '<img src="assets/copy.png" alt=""> Copied!';
-        
+
                 setTimeout(() => {
                     hint.innerHTML = '<img src="assets/copy.png" alt=""> Tap to copy';
                 }, 1500);
@@ -123,46 +114,45 @@
                 hint.innerHTML = '<img src="assets/copy.png" alt=""> Couldn\'t copy!';
             }
         }
+
         async function saveImage() {
-        
+
             const quote = document.getElementById("generatedText").textContent;
-        
-            if (!quote || quote === "..." || quote === "enable at least one format") {
+
+            if (!quote || quote === "..." || quote === "fill up words-motivational.js first!") {
                 return;
             }
+
             await document.fonts.load("bold 90px VT323");
-        
+
             const canvas = document.createElement("canvas");
             const ctx = canvas.getContext("2d");
-        
+
             const width = 1200;
             const padding = 55;
-        
-            ctx.fillStyle = "#f2f2f2";
-        
+
             const logo = new Image();
-        
+
             logo.onload = function () {
-        
+
                 const logoHeight = 115;
                 const logoWidth = (logo.width / logo.height) * logoHeight;
-        
-                const headerY = 45;
+
                 const headerHeight = 120;
-        
+
                 let fontSize = 90;
                 ctx.font = `bold ${fontSize}px VT323`;
-        
+
                 const maxWidth = width - padding * 2 - 80;
                 let lines = [];
-        
+
                 function wrapText() {
                     lines = [];
                     let line = "";
-        
+
                     quote.split(" ").forEach(word => {
                         const testLine = line ? line + " " + word : word;
-        
+
                         if (ctx.measureText(testLine).width > maxWidth && line) {
                             lines.push(line);
                             line = word;
@@ -170,27 +160,24 @@
                             line = testLine;
                         }
                     });
-        
+
                     if (line) lines.push(line);
                 }
-        
+
                 wrapText();
 
-                while (
-                    lines.length > 3 &&
-                    fontSize > 50
-                ) {
+                while (lines.length > 3 && fontSize > 50) {
                     fontSize -= 5;
                     ctx.font = `bold ${fontSize}px VT323`;
                     wrapText();
                 }
-        
+
                 const lineHeight = fontSize * 1.15;
                 const quoteHeight = lines.length * lineHeight;
 
                 const footerHeight = 65;
                 const height = headerHeight + quoteHeight + footerHeight + 70;
-        
+
                 canvas.width = width;
                 canvas.height = height;
 
@@ -201,13 +188,7 @@
                 ctx.fillRect(0, 0, 12, height);
                 ctx.fillRect(width - 12, 0, 12, height);
 
-                ctx.drawImage(
-                    logo,
-                    45,
-                    25,
-                    logoWidth,
-                    logoHeight
-                );
+                ctx.drawImage(logo, 45, 25, logoWidth, logoHeight);
 
                 ctx.fillStyle = "#222034";
                 ctx.font = "bold 48px VT323";
@@ -217,9 +198,9 @@
                 ctx.textAlign = "center";
                 ctx.textBaseline = "middle";
                 ctx.font = `bold ${fontSize}px VT323`;
-        
+
                 const quoteCenter = headerHeight + quoteHeight / 2 + 25;
-        
+
                 lines.forEach((text, index) => {
                     ctx.fillText(
                         text,
@@ -232,7 +213,7 @@
                 ctx.fillStyle = "#777777";
                 ctx.font = "bold 28px VT323";
                 ctx.textAlign = "center";
-        
+
                 ctx.fillText(
                     "clocktwt.github.io/useful-tools-co",
                     width / 2,
@@ -244,11 +225,11 @@
                 link.href = canvas.toDataURL("image/png");
                 link.click();
             };
-        
+
             logo.onerror = function () {
                 alert("Couldn't load the logo. Check the image path.");
             };
-        
+
             logo.src = "assets/P.E.N.I.S.enlarged.png";
         }
 
