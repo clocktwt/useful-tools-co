@@ -109,7 +109,8 @@ const nounsQ1 = [
   "rich old men",
   "they/them",
   "yaoi",
-  "lesbians"
+  "lesbians",
+  "discord egirls",
 ];
 
 
@@ -225,7 +226,8 @@ const nounsQ2 = [
   "rich old man",
   "they/them",
   "yaoi",
-  "lesbian"
+  "lesbian",
+  "discord egirl"
 ];
 
 
@@ -342,5 +344,6 @@ const nounsQ3 = [
   "rich old men",
   "they/them",
   "yaoi",
-  "lesbian"
+  "lesbian",
+  "discord egirls"
 ];
