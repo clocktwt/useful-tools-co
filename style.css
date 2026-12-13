@@ -126,6 +126,73 @@ input:focus {
     overflow-wrap: anywhere;
 }
 
+.format-options {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin: 25px auto;
+    width: 400px;
+    max-width: 90%;
+}
+
+.format-options label {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    width: 100%;
+    padding: 12px 18px;
+    box-sizing: border-box;
+    font-size: 25px;
+    font-family: 'VT323', monospace;
+    background-color: #222034;
+    color: white;
+    box-shadow: 0 4px 0 #20202b;
+    cursor: pointer;
+    transition: none;
+}
+
+.format-options label:hover {
+    background-color: #3b375a;
+    transform: translateY(-1px);
+    box-shadow: 0 5px 0 #20202b;
+}
+
+.format-options input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    padding: 0;
+    margin: 0;
+    border: 2px solid white;
+    background-color: #222034;
+    box-shadow: none;
+    cursor: pointer;
+    position: relative;
+}
+
+.format-options input[type="checkbox"]:checked {
+    background-color: white;
+}
+
+.format-options input[type="checkbox"]:checked::after {
+    content: "✓";
+    color: #222034;
+    font-family: 'VT323', monospace;
+    font-size: 22px;
+    position: absolute;
+    left: 2px;
+    top: -5px;
+}
+
+.format-options input[type="checkbox"]:focus-visible {
+    outline: 2px solid #aaa3e0;
+    outline-offset: 3px;
+}
+
 @media (max-width: 600px) {
     #time {
         font-size: 60px;
