@@ -129,67 +129,56 @@ input:focus {
 .format-options {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 12px;
-    margin: 25px auto;
+    align-items: flex-start;
+    gap: 10px;
     width: 400px;
     max-width: 90%;
+    margin: 25px auto;
 }
 
 .format-options label {
     display: flex;
     align-items: center;
-    justify-content: flex-start;
-    gap: 12px;
-    width: 100%;
-    padding: 12px 18px;
-    box-sizing: border-box;
-    font-size: 25px;
+    gap: 10px;
     font-family: 'VT323', monospace;
-    background-color: #222034;
-    color: white;
-    box-shadow: 0 4px 0 #20202b;
+    font-size: 25px;
+    color: #222034;
     cursor: pointer;
-    transition: none;
-}
-
-.format-options label:hover {
-    background-color: #3b375a;
-    transform: translateY(-1px);
-    box-shadow: 0 5px 0 #20202b;
 }
 
 .format-options input[type="checkbox"] {
     appearance: none;
     -webkit-appearance: none;
-    flex-shrink: 0;
     width: 22px;
     height: 22px;
+    min-width: 22px;
     padding: 0;
     margin: 0;
-    border: 2px solid white;
-    background-color: #222034;
-    box-shadow: none;
+    border: 2px solid #222034;
+    background-color: #f2f2f2;
+    box-shadow: 0 3px 0 #777777;
     cursor: pointer;
     position: relative;
 }
 
 .format-options input[type="checkbox"]:checked {
-    background-color: white;
+    background-color: #222034;
 }
 
 .format-options input[type="checkbox"]:checked::after {
-    content: "✓";
-    color: #222034;
-    font-family: 'VT323', monospace;
-    font-size: 22px;
+    content: "";
     position: absolute;
-    left: 2px;
-    top: -5px;
+    left: 5px;
+    top: 1px;
+    width: 6px;
+    height: 11px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
 }
 
 .format-options input[type="checkbox"]:focus-visible {
-    outline: 2px solid #aaa3e0;
+    outline: 2px solid #655c9c;
     outline-offset: 3px;
 }
 
