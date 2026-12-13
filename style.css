@@ -98,6 +98,8 @@ p {
 
 h1 {
     font-size: 68px;
+    padding-right: 75px;
+    padding-left: 75px;
 }
 
 h2 {
@@ -281,6 +283,13 @@ input:focus {
         transform: none;
     }
 
+    .main::after {
+        width: 60px;
+        height: 60px;
+        top: 15px;
+        right: 15px;
+    }
+
     .button-container {
         width: 100%;
     }
@@ -288,4 +297,22 @@ input:focus {
 
 * {
     border-radius: 0 !important;
+}
+
+.main {
+    position: relative;
+}
+
+.main::after {
+    content: "";
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    width: 85px;
+    height: 85px;
+    background-image: url("assets/P.E.N.I.S.enlarged.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    pointer-events: none;
 }
