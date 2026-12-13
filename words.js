@@ -16,7 +16,23 @@ const verbs = [
   "jerk off",
   "insult",
   "give birth to",
-  "deal drugs to"
+  "deal drugs to",
+  "shower with",
+  "draw",
+  "smack",
+  "hit",
+  "slap",
+  "eviscerate",
+  "perscribe",
+  "treat",
+  "interview",
+  "talk to my family",
+  "got groomed on",
+  "groom",
+  "assemble",
+  "order",
+  "wait for",
+  "don't look at"
 ];
 
 const nouns = [
@@ -31,5 +47,21 @@ const nouns = [
   "building",
   "hospital",
   "murderer",
-  "drug dealer"
+  "drug dealer",
+  "catwomen",
+  "discord",
+  "youtube",
+  "instagram",
+  "snapchat",
+  "threads",
+  "twitter",
+  "X the everything app",
+  "X (formerly twitter)",
+  "chicken",
+  "keyboard",
+  "heated toilet seat",
+  "mansion",
+  "school bell",
+  "the price tag",
+  "walmart"
 ];
