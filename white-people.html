@@ -114,12 +114,13 @@
         
             try {
                 await navigator.clipboard.writeText(text);
-                hint.textContent = "Copied!";
+                hint.innerHTML = '<img src="assets/copy.png" alt=""> Copied!';
+        
                 setTimeout(() => {
-                    hint.textContent = "Tap to copy";
+                    hint.innerHTML = '<img src="assets/copy.png" alt=""> Tap to copy';
                 }, 1500);
             } catch (error) {
-                hint.textContent = "Couldn't copy!";
+                hint.innerHTML = '<img src="assets/copy.png" alt=""> Couldn\'t copy!';
             }
         }
         async function saveImage() {
