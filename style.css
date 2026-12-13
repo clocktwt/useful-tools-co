@@ -37,6 +37,13 @@ body {
     line-height: 1;
 }
 
+.save-button {
+    padding: 5px 18px;
+    font-size: 28px;
+    line-height: 1;
+    min-height: 0;
+}
+
 button:disabled {
     opacity: 0.6;
     cursor: wait;
