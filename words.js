@@ -50,7 +50,9 @@ const verbs = [
   "came out to",
   "smash",
   "write fanfics about",
-  "juggle"
+  "juggle",
+  "they/them",
+  "fuck"
 ];
 
 const nouns = [
@@ -101,5 +103,7 @@ const nouns = [
   "someone's dad",
   "someone's mom",
   "inflation porn",
-  "my balls"
+  "my balls",
+  "rich old men",
+  "they/them"
 ];
