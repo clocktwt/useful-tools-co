@@ -1,10 +1,12 @@
 
 const verbs = [
   "kill",
-  "shower",
+  "shower with",
+  "bathe",
   "raise",
   "enjoy",
   "drink",
+  "eat",
   "do drugs with",
   "get upset at",
   "play wordle with",
@@ -37,7 +39,10 @@ const verbs = [
   "manipulate",
   "lie to",
   "masturbate to",
-  "jerk off to"
+  "jerk off to",
+  "stab",
+  "get stabbed by",
+  "do surgery on"
 ];
 
 const nouns = [
@@ -79,5 +84,8 @@ const nouns = [
   "LED lights",
   "chartreuse-colored walls",
   "tech CEOs",
-  "pornhub"
+  "pornhub",
+  "solid foods",
+  "lean",
+  "mom before school"
 ];
