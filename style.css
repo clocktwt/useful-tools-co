@@ -60,14 +60,14 @@ h1 {
 button,
 .button {
     cursor: pointer;
-    padding: 14px 20px;
-    font-size: 24px;
+    padding: 7px 14px;
+    font-size: 25px;
     font-weight: bold;
     font-family: Arial, sans-serif;
     background-color: #222034;
     color: white;
     border: none;
-    border-radius: 8px;
+    border-radius: 4px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
     transition: all 0.25s ease;
     text-decoration: none;
