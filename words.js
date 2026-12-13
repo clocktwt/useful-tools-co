@@ -26,7 +26,7 @@ const verbs = [
   "perscribe",
   "treat",
   "interview",
-  "talk to my family",
+  "talk to my family on",
   "get groomed on",
   "groom",
   "assemble",
@@ -35,7 +35,7 @@ const verbs = [
   "don't look at",
   "neigh",
   "manipulate",
-  "lie",
+  "lie to",
   "masturbate to",
   "jerk off to"
 ];
