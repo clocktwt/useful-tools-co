@@ -77,6 +77,38 @@ button:active,
     margin: 0 auto;
 }
 
+
+input {
+    padding: 14px 16px;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    border: 2px solid #222034;
+    border-radius: 8px;
+    outline: none;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+input:focus {
+    border-color: #655c9c;
+}
+
+#result {
+    margin: 30px 0;
+}
+
+#time {
+    font-size: 75px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    #time {
+        font-size: 45px;
+    }
+}
+
+
 .main-image {
     display: block;
     width: 80%;
