@@ -19,11 +19,9 @@
         <h1>white people be like</h1>
         <hr><br>
 
-        <div class="generated-container">
+        <div class="generated-container" onclick="copyText()" title="Tap to copy">
             <h2 id="generatedText">...</h2>
-            <button class="copy-button" onclick="copyText()">
-                <img src="assets/copy.png" alt="Copy">
-            </button>
+            <span class="copy-hint">Tap to copy</span>
         </div>
 
         <div class="format-options">
@@ -107,9 +105,19 @@
             document.getElementById("generatedText").textContent = sentence;
         }
 
-        function copyText() {
+        async function copyText() {
             const text = document.getElementById("generatedText").textContent;
-            navigator.clipboard.writeText(text);
+            const hint = document.querySelector(".copy-hint");
+        
+            try {
+                await navigator.clipboard.writeText(text);
+                hint.textContent = "Copied!";
+                setTimeout(() => {
+                    hint.textContent = "Tap to copy";
+                }, 1500);
+            } catch (error) {
+                hint.textContent = "Couldn't copy!";
+            }
         }
         async function saveImage() {
         
@@ -138,10 +146,10 @@
                 const headerY = 45;
                 const headerHeight = 120;
         
-                let fontSize = 100;
+                let fontSize = 90;
                 ctx.font = `bold ${fontSize}px VT323`;
         
-                const maxWidth = width - padding * 2;
+                const maxWidth = width - padding * 2 - 80;
                 let lines = [];
         
                 function wrapText() {
@@ -166,7 +174,7 @@
 
                 while (
                     lines.length > 3 &&
-                    fontSize > 55
+                    fontSize > 50
                 ) {
                     fontSize -= 5;
                     ctx.font = `bold ${fontSize}px VT323`;
