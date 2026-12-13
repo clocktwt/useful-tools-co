@@ -1,27 +1,27 @@
 const nouns = [
   "bat",
-  "bat",
-  "bat",
-  "bat",
-  "bat",
-  "bat",
-  "bat"
+  "catwoman",
+  "shit",
+  "angel",
+  "word",
+  "idiot",
+  "tool"
 ]
 
 const verbs = [
   "kill",
-  "kill",
-  "kill",
-  "kill",
-  "kill",
-  "kill",
-  "kill"
+  "fuck",
+  "place",
+  "ride",
+  "wait for",
+  "possess",
+  "train"
 ]
 
 const situations = [
   "when you suck",
-  "when you suck",
-  "when you suck",
-  "when you suck",
-  "when you suck"
+  "at the crossroads",
+  "as youre suciding",
+  "when youre airborne",
+  "as youre exploding"
 ]
