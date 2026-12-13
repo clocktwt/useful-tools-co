@@ -18,8 +18,8 @@ body {
     box-sizing: border-box;
     border-left: 2px solid white;
     border-right: 2px solid white;
-    box-shadow: inset 15px 0 15px -15px black,
-                inset -15px 0 15px -15px black;
+    box-shadow: inset 15px 0 15px 0px black,
+                inset -15px 0 15px 0px black;
 }
 
 .back-button {
@@ -31,7 +31,7 @@ body {
     height: 51px;
     padding: 0;
     margin-bottom: 10px;
-    font-size: 24px;
+    font-size: 34px;
     box-sizing: border-box;
     line-height: 1;
 }
@@ -43,16 +43,16 @@ button:disabled {
 }
 
 p {
-    font-size: 25px;
+    font-size: 34px;
 }
 
 h1 {
-    font-size: 55px;
+    font-size: 68px;
     font-weight: bold;
 }
 
 .footer {
-    font-size: 15px;
+    font-size: 22px;
     color: darkgray;
     text-align: center;
     margin-top: auto;
@@ -61,15 +61,15 @@ h1 {
 button,
 .button {
     cursor: pointer;
-    padding: 7px 14px;
-    font-size: 22px;
+    padding: 12px 18px;
+    font-size: 32px;
     font-weight: bold;
     font-family: 'VT323', monospace;
     background-color: #222034;
     color: white;
     border: none;
     border-radius: 4px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 2px 0px rgba(0, 0, 0, 0.2);
     transition: all 0s ease;
     text-decoration: none;
     display: inline-block;
@@ -86,22 +86,21 @@ button:active,
 .button:active {
     transform: translateY(1px) scale(0.99);
     background-color: #32323c;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 2px 0px rgba(0, 0, 0, 0.2);
 }
 
 .button-container {
     display: flex;
     flex-direction: column;
     gap: 22px;
-    width: 350px;
+    width: 400px;
     max-width: 90%;
     margin: 0 auto;
 }
 
-
 input {
     padding: 14px 16px;
-    font-size: 20px;
+    font-size: 30px;
     font-family: 'VT323', monospace;
     border: 2px solid #222034;
     border-radius: 8px;
@@ -119,16 +118,36 @@ input:focus {
 }
 
 #time {
-    font-size: 75px;
+    font-size: 95px;
     overflow-wrap: anywhere;
 }
 
 @media (max-width: 600px) {
     #time {
-        font-size: 45px;
+        font-size: 60px;
+    }
+
+    h1 {
+        font-size: 48px;
+    }
+
+    p {
+        font-size: 27px;
+    }
+
+    .footer {
+        font-size: 18px;
+    }
+
+    .button,
+    button {
+        font-size: 26px;
+    }
+
+    input {
+        font-size: 25px;
     }
 }
-
 
 .main-image {
     display: block;
@@ -147,15 +166,6 @@ input:focus {
     .main-image {
         width: 95%;
         transform: none;
-    }
-
-    p {
-        font-size: 18px;
-    }
-
-    .button,
-    button {
-        font-size: 17px;
     }
 
     .button-container {
