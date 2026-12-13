@@ -131,7 +131,7 @@ input:focus {
     flex-direction: column;
     align-items: flex-start;
     gap: 10px;
-    width: 400px;
+    width: 440px;
     max-width: 90%;
     margin: 25px auto;
 }
@@ -141,7 +141,7 @@ input:focus {
     align-items: center;
     gap: 10px;
     font-family: 'VT323', monospace;
-    font-size: 25px;
+    font-size: 28px;
     color: #222034;
     cursor: pointer;
 }
