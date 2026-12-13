@@ -15,7 +15,6 @@ const verbs = [
   "kill",
   "kill",
   "kill",
-  "kill",
   "kill"
 ]
 
