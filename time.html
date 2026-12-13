@@ -19,7 +19,7 @@
                 id="location"
                 placeholder="Enter a location..."
               >
-            <button>Check</button>
+            <button onclick="checkTime()">Check</button>
         </div>
 
         <div id="result" style="display: none;">
@@ -28,7 +28,7 @@
         </div>
 
         <div class="button-container">
-            <a href="index.html" class="button">←</a>
+            <a href="index.html" class="button back-button">←</a>
         </div>
 
         <p class="footer">
@@ -37,5 +37,48 @@
         </p>
 
     </div>
+    
+    <script>
+        function checkTime() {
+            const location = document.getElementById("location").value.trim();
+    
+            if (location === "") {
+                alert("Please enter a location!");
+                return;
+            }
+            const hours = Math.floor(Math.random() * 100);
+            const minutes = Math.floor(Math.random() * 100);
+    
+            let period;
+    
+            if (Math.random() < 0.01) {
+                period = "TM";
+            } else {
+                period = Math.random() < 0.5 ? "AM" : "PM";
+            }
+    
+            const time =
+                String(hours).padStart(2, "0") + ":" +
+                String(minutes).padStart(2, "0") + " " +
+                period;
+    
+            document.getElementById("locationText").textContent =
+                "The time in " + location + " is:";
+    
+            document.getElementById("time").textContent = time;
+    
+            document.getElementById("result").style.display = "block";
+        }
+    
+        // Allow pressing Enter instead of clicking Check
+        document.getElementById("location").addEventListener("keydown", function(event) {
+            if (event.key === "Enter") {
+                checkTime();
+            }
+        });
+    </script>
+</body>
+</html>
+
 </body>
 </html>
