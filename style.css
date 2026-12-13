@@ -318,3 +318,7 @@ input:focus {
     background-position: center;
     pointer-events: none;
 }
+
+.no-logo .main::after {
+    display: none;
+}
