@@ -49,7 +49,6 @@ p {
 
 h1 {
     font-size: 68px;
-    font-weight: bold;
 }
 
 .footer {
@@ -64,7 +63,6 @@ button,
     cursor: pointer;
     padding: 12px 18px;
     font-size: 32px;
-    font-weight: bold;
     font-family: 'VT323', monospace;
     background-color: #222034;
     color: white;
