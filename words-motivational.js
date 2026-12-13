@@ -3,9 +3,9 @@ const nouns = [
 ]
 
 const verbs = [
-  
+  "kill",
 ]
 
 const situations = [
-  
+  "when you suck",
 ]
