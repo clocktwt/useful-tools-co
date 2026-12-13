@@ -21,6 +21,22 @@
         <div class="button-container">
             <button onclick="generateText()">Generate</button>
         </div>
+        <div class="format-options">
+            <label>
+                <input type="checkbox" id="format1" checked>
+                ... lets [verb] [noun] and [verb] [noun]
+            </label>
+        
+            <label>
+                <input type="checkbox" id="format2" checked>
+                ... yeah i [verb] my [noun]
+            </label>
+        
+            <label>
+                <input type="checkbox" id="format3" checked>
+                ... "[verb] your [noun]"
+            </label>
+        </div>
 
         <h2 id="generatedText">...</h2>
 
@@ -39,26 +55,49 @@
         
         function generateText() {
         
-            const format = Math.floor(Math.random() * 2);
-            let sentence;
-            if (format === 0) {
+            const formats = [
+                document.getElementById("format1").checked,
+                document.getElementById("format2").checked,
+                document.getElementById("format3").checked
+            ];
         
-                // white people be like lets [verb] [noun] and [verb] [noun]
+            const enabledFormats = formats
+                .map((enabled, index) => enabled ? index : -1)
+                .filter(index => index !== -1);
+        
+            if (enabledFormats.length === 0) {
+                document.getElementById("generatedText").textContent =
+                    "enable at least one format";
+                return;
+            }
+        
+            const format = randomItem(enabledFormats);
+            let sentence;
+        
+            if (format === 0) {
         
                 const verb1 = randomItem(verbs);
                 const noun1 = randomItem(nouns);
                 const verb2 = randomItem(verbs);
                 const noun2 = randomItem(nouns);
+        
                 sentence = `white people be like lets ${verb1} ${noun1} and ${verb2} ${noun2}`;
         
-            } else {
-        
-                // white people be like yeah i [verb] my [noun]
+            } else if (format === 1) {
         
                 const verb = randomItem(verbs);
                 const noun = randomItem(nouns);
+        
                 sentence = `white people be like yeah i ${verb} my ${noun}`;
+        
+            } else {
+        
+                const verb = randomItem(verbs);
+                const noun = randomItem(nouns);
+        
+                sentence = `white people be like "${verb} your ${noun}"`;
             }
+        
             document.getElementById("generatedText").textContent = sentence;
         }
     </script>
