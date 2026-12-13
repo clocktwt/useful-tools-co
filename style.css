@@ -21,6 +21,15 @@ body {
                 inset -15px 0 15px -15px black;
 }
 
+.back-button {
+    align-self: flex-start;
+    width: 50px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    padding: 10px;
+    font-size: 24px;
+}
+
 p {
     font-size: 25px;
 }
