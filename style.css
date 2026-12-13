@@ -1,1 +1,111 @@
 
+body {
+    margin: 0;
+    background-color: #222034;
+}
+
+.main {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    border-left: 2px solid white;
+    border-right: 2px solid white;
+    box-shadow: inset 15px 0 15px -15px black,
+                inset -15px 0 15px -15px black;
+}
+
+p {
+    font-size: 25px;
+}
+
+h1 {
+    font-size: 55px;
+    font-weight: bold;
+}
+
+.footer {
+    font-size: 15px;
+    color: darkgray;
+    text-align: center;
+    margin-top: auto;
+}
+
+button,
+.button {
+    cursor: pointer;
+    padding: 14px 20px;
+    font-size: 24px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    background-color: #222034;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: all 0.25s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+button:hover,
+.button:hover {
+    transform: translateY(-1px);
+    background-color: #3b375a;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+}
+
+button:active,
+.button:active {
+    transform: translateY(1px) scale(0.98);
+    background-color: #32323c;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    width: 350px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.main-image {
+    display: block;
+    width: 80%;
+    max-width: 700px;
+    height: auto;
+    margin: 30px auto;
+    transform: scale(1.2, 1.2);
+}
+
+@media (max-width: 600px) {
+    .main {
+        padding: 15px;
+    }
+
+    .main-image {
+        width: 95%;
+        transform: none;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    .button,
+    button {
+        font-size: 17px;
+    }
+
+    .button-container {
+        width: 100%;
+    }
+}
