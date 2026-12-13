@@ -78,31 +78,29 @@
             let sentence;
         
             if (format === 0) {
-        
-                const verb1 = randomItem(verbs);
-                const noun1 = randomItem(nouns);
-                const verb2 = randomItem(verbs);
-                const noun2 = randomItem(nouns);
+                const verb1 = randomItem(verbsQ1);
+                const noun1 = randomItem(nounsQ1);
+                const verb2 = randomItem(verbsQ1);
+                const noun2 = randomItem(nounsQ1);
         
                 sentence = `white people be like lets ${verb1} ${noun1} and ${verb2} ${noun2}`;
         
             } else if (format === 1) {
-        
-                const verb = randomItem(verbs);
-                const noun = randomItem(nouns);
+                const verb = randomItem(verbsQ2);
+                const noun = randomItem(nounsQ2);
         
                 sentence = `white people be like yeah i ${verb} my ${noun}`;
         
             } else {
-        
-                const verb = randomItem(verbs);
-                const noun = randomItem(nouns);
+                const verb = randomItem(verbsQ3);
+                const noun = randomItem(nounsQ3);
         
                 sentence = `white people be like "${verb} your ${noun}"`;
             }
         
             document.getElementById("generatedText").textContent = sentence;
         }
+
     </script>
     
 </body>
