@@ -18,8 +18,9 @@ body {
     box-sizing: border-box;
     border-left: 2px solid white;
     border-right: 2px solid white;
-    box-shadow: inset 15px 0 15px 0px black,
-                inset -15px 0 15px 0px black;
+    box-shadow:
+        inset 15px 0 0 black,
+        inset -15px 0 0 black;
 }
 
 .back-button {
@@ -69,24 +70,24 @@ button,
     color: white;
     border: none;
     border-radius: 4px;
-    box-shadow: 0 2px 0px rgba(0, 0, 0, 0.2);
-    transition: all 0s ease;
+    box-shadow: 4px 4px 0 black;
+    transition: none;
     text-decoration: none;
     display: inline-block;
 }
 
 button:hover,
 .button:hover {
-    transform: translateY(-1px);
+    transform: translate(-1px, -1px);
     background-color: #3b375a;
-    box-shadow: 0 7px 11px rgba(0, 0, 0, 0.25);
+    box-shadow: 5px 5px 0 black;
 }
 
 button:active,
 .button:active {
-    transform: translateY(1px) scale(0.99);
+    transform: translate(3px, 3px);
     background-color: #32323c;
-    box-shadow: 0 2px 0px rgba(0, 0, 0, 0.2);
+    box-shadow: 1px 1px 0 black;
 }
 
 .button-container {
@@ -103,10 +104,11 @@ input {
     font-size: 30px;
     font-family: 'VT323', monospace;
     border: 2px solid #222034;
-    border-radius: 8px;
+    border-radius: 4px;
     outline: none;
     box-sizing: border-box;
     width: 100%;
+    box-shadow: 3px 3px 0 black;
 }
 
 input:focus {
