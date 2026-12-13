@@ -284,9 +284,9 @@ input:focus {
     }
 
     .main::after {
-        width: 90px;
-        height: 90px;
-        top: 15px;
+        width: 110px;
+        height: 110px;
+        top: 0px;
         right: 15px;
     }
 
@@ -306,10 +306,10 @@ input:focus {
 .main::after {
     content: "";
     position: absolute;
-    top: 20px;
+    top: 0px;
     right: 25px;
-    width: 130px;
-    height: 130px;
+    width: 160px;
+    height: 160px;
     background-image: url("assets/P.E.N.I.S.enlarged.png");
     background-size: contain;
     background-repeat: no-repeat;
