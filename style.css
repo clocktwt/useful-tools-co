@@ -50,12 +50,15 @@ button:disabled {
     transform: none;
 }
 
+/* Generated quote and copy hint */
 .generated-container {
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 12px;
+    gap: 2px;
     margin: 10px 0;
+    cursor: pointer;
 }
 
 .generated-container h2 {
@@ -63,41 +66,14 @@ button:disabled {
     overflow-wrap: anywhere;
 }
 
-.generated-container .copy-button {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 32px;
-    height: 32px;
-    min-width: 32px;
-    padding: 3px;
-    margin: 0;
-    flex-shrink: 0;
-    box-sizing: border-box;
-    box-shadow: 0 3px 0 #20202b;
+.copy-hint {
+    font-size: 18px;
+    color: #999999;
+    opacity: 0.8;
 }
 
-.generated-container .copy-button img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-}
-
-.copy-button {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 7px;
-    width: 38px;
-    height: 38px;
-    flex-shrink: 0;
-}
-
-.copy-button img {
-    width: 22px;
-    height: 22px;
-    object-fit: contain;
+.generated-container:hover .copy-hint {
+    color: #222034;
 }
 
 p {
@@ -109,7 +85,7 @@ h1 {
 }
 
 h2 {
-    font-size: 50px
+    font-size: 50px;
 }
 
 .footer {
@@ -263,6 +239,10 @@ input:focus {
 
     input {
         font-size: 25px;
+    }
+
+    .copy-hint {
+        font-size: 16px;
     }
 }
 
