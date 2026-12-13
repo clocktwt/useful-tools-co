@@ -4,31 +4,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>P.E.N.I.S. -- Time</title>
+
     <link href="style.css" rel="stylesheet">
 </head>
 
 <body>
     <div class="main">
-        <h1>THE TIME (field-tested and timekeeper-approved)</h1>
+
+        <a href="index.html" class="button back-button">←</a>
+
+        <h1>THE TIME <br>(field-tested and timekeeper-approved)</h1>
+
         <p>Enter a location</p>
 
         <div class="button-container">
+
             <input
                 type="text"
                 id="location"
                 placeholder="Enter a location..."
-              >
-            <button onclick="checkTime()">Check</button>
+            >
+
+            <button id="checkButton" onclick="checkTime()">Check</button>
+
         </div>
 
         <div id="result" style="display: none;">
-            <p id="locationText"></p>
-            <h1 id="time"></h1>
-        </div>
 
-        <div class="button-container">
-            <a href="index.html" class="button back-button">←</a>
+            <p id="locationText"></p>
+
+            <h1 id="time"></h1>
+
         </div>
 
         <p class="footer">
@@ -37,48 +45,58 @@
         </p>
 
     </div>
-    
+
     <script>
         function checkTime() {
+
             const location = document.getElementById("location").value.trim();
-    
+            const button = document.getElementById("checkButton");
+            const result = document.getElementById("result");
+            const timeDisplay = document.getElementById("time");
+            const locationText = document.getElementById("locationText");
+
             if (location === "") {
                 alert("Please enter a location!");
                 return;
             }
-            const hours = Math.floor(Math.random() * 100);
-            const minutes = Math.floor(Math.random() * 100);
-    
-            let period;
-    
-            if (Math.random() < 0.01) {
-                period = "TM";
-            } else {
-                period = Math.random() < 0.5 ? "AM" : "PM";
-            }
-    
-            const time =
-                String(hours).padStart(2, "0") + ":" +
-                String(minutes).padStart(2, "0") + " " +
-                period;
-    
-            document.getElementById("locationText").textContent =
-                "The time in " + location + " is:";
-    
-            document.getElementById("time").textContent = time;
-    
-            document.getElementById("result").style.display = "block";
+
+            button.disabled = true;
+
+            result.style.display = "block";
+            locationText.textContent = "The time in " + location + " is:";
+            timeDisplay.textContent = "Checking...";
+
+            setTimeout(function() {
+
+                const hours = Math.floor(Math.random() * 100);
+                const minutes = Math.floor(Math.random() * 100);
+
+                let period;
+
+                if (Math.random() < 0.01) {
+                    period = "TM";
+                } else {
+                    period = Math.random() < 0.5 ? "AM" : "PM";
+                }
+
+                const time =
+                    String(hours).padStart(2, "0") + ":" +
+                    String(minutes).padStart(2, "0") + " " +
+                    period;
+
+                timeDisplay.textContent = time;
+
+                button.disabled = false;
+
+            }, 2000);
         }
-    
-        // Allow pressing Enter instead of clicking Check
+
         document.getElementById("location").addEventListener("keydown", function(event) {
             if (event.key === "Enter") {
                 checkTime();
             }
         });
     </script>
-</body>
-</html>
 
 </body>
 </html>
