@@ -306,8 +306,9 @@ input:focus {
 .main::after {
     content: "";
     position: absolute;
-    top: 0px;
-    right: 25px;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
     width: 160px;
     height: 160px;
     background-image: url("assets/P.E.N.I.S.enlarged.png");
