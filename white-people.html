@@ -18,7 +18,12 @@
 
         <h1>white people be like</h1>
         <hr><br>
-        <h2 id="generatedText">...</h2>
+        <div class="generated-container">
+            <h2 id="generatedText">...</h2>
+            <button class="copy-button" onclick="copyText()">
+                <img src="assets/copy.png" alt="Copy">
+            </button>
+        </div>
 
         <div class="format-options">
             <label>
@@ -101,6 +106,10 @@
             document.getElementById("generatedText").textContent = sentence;
         }
 
+        function copyText() {
+            const text = document.getElementById("generatedText").textContent;
+            navigator.clipboard.writeText(text);
+        }
     </script>
     
 </body>
