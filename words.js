@@ -44,7 +44,13 @@ const verbs = [
   "jerk off to",
   "stab",
   "get stabbed by",
-  "do surgery on"
+  "do surgery on",
+  "fuck",
+  "have sex with",
+  "came out to",
+  "smash",
+  "write fanfics about",
+  "juggle"
 ];
 
 const nouns = [
@@ -74,7 +80,7 @@ const nouns = [
   "heated toilet seat",
   "mansion",
   "school bell",
-  "the price tag",
+  "price tag",
   "walmart",
   "drawings",
   "food",
@@ -92,4 +98,8 @@ const nouns = [
   "mom before school",
   "patients",
   "friends",
+  "someone's dad",
+  "someone's mom",
+  "inflation porn",
+  "my balls"
 ];
