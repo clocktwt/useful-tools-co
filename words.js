@@ -188,6 +188,7 @@ const nouns = [
     { format1: "claude", format2: "claude", format3: "claude" },
     { format1: "c.ai", format2: "c.ai", format3: "c.ai" },
     { format1: "the white house", format2: "white house", format3: "white house" },
+    { format1: "my life savings", format2: "life savings", format3: "life savings" },
 ];
 
 // f1 lets kill [noun]
