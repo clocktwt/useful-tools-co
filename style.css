@@ -70,7 +70,7 @@ button:disabled {
 
 .generated-container h2 {
     width: 100%;
-    max-height: 145px;
+    max-height: 150px;
     overflow-y: auto;
     overflow-wrap: anywhere;
     word-break: normal;
@@ -80,7 +80,7 @@ button:disabled {
     justify-content: center;
 
     margin: 0;
-    line-height: 1.05;
+    line-height: 1;
 }
 
 .copy-hint {
