@@ -70,47 +70,47 @@
         }
 
         function generateText() {
-
+        
             const formats = [
                 document.getElementById("format1").checked,
                 document.getElementById("format2").checked,
                 document.getElementById("format3").checked
             ];
-
+        
             const enabledFormats = formats
-                .map((enabled, index) => enabled ? index : -1)
+                .map((enabled, index) => enabled ? index + 1 : -1)
                 .filter(index => index !== -1);
-
+        
             if (enabledFormats.length === 0) {
                 document.getElementById("generatedText").textContent =
                     "enable at least one format";
                 return;
             }
-
-            const format = randomItem(enabledFormats);
+        
+            const format = `format${randomItem(enabledFormats)}`;
+        
+            const randomVerb = randomItem(verbs)[format];
+            const randomNoun = randomItem(nouns)[format];
+        
             let sentence;
-
-            if (format === 0) {
-                const verb1 = randomItem(verbsQ1);
-                const noun1 = randomItem(nounsQ1);
-                const verb2 = randomItem(verbsQ1);
-                const noun2 = randomItem(nounsQ1);
-
-                sentence = `white people be like lets ${verb1} ${noun1} and ${verb2} ${noun2}`;
-
-            } else if (format === 1) {
-                const verb = randomItem(verbsQ2);
-                const noun = randomItem(nounsQ2);
-
-                sentence = `white people be like yeah i ${verb} my ${noun}`;
-
+        
+            if (format === "format1") {
+        
+                const verb2 = randomItem(verbs)[format];
+                const noun2 = randomItem(nouns)[format];
+        
+                sentence = `white people be like lets ${randomVerb} ${randomNoun} and ${verb2} ${noun2}`;
+        
+            } else if (format === "format2") {
+        
+                sentence = `white people be like yeah i ${randomVerb} my ${randomNoun}`;
+        
             } else {
-                const verb = randomItem(verbsQ3);
-                const noun = randomItem(nounsQ3);
-
-                sentence = `white people be like "${verb} your ${noun}"`;
+        
+                sentence = `white people be like "${randomVerb} your ${randomNoun}"`;
+        
             }
-
+        
             document.getElementById("generatedText").textContent = sentence;
         }
 
