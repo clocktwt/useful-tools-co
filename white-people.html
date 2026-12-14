@@ -78,6 +78,10 @@
         }
         
         function generateText() {
+            if (Math.random() < 0.1) {
+                window.location.href = "horse.html";
+                return;
+            }
             const formats = [
                 document.getElementById("format1").checked,
                 document.getElementById("format2").checked,
