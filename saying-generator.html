@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>P.E.N.I.S. -- Motivational Quotes</title>
+    <title>P.E.N.I.S. -- Sayings</title>
 
     <link href="style.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
@@ -13,7 +13,7 @@
 <body>
     <div class="main">
         <a href="index.html" class="button back-button">←</a>
-        <h1>motivational quotes</h1>
+        <h1>saying generator</h1>
         <hr><br>
 
         <div
@@ -47,53 +47,28 @@
         }
 
         function generateText() {
-
+            if (Math.random() < 0.0005) {
+                window.location.href = "horse.html";
+                return;
+            }
             const noun = () => randomItem(nouns);
             const verb = () => randomItem(verbs);
             const situation = () => randomItem(situations);
 
             const formats = [
-
-                // Situation + verb + noun
                 () => `when ${situation()}, ${verb()} ${noun()}`,
-
-                // Verb + noun + verb
                 () => `${verb()} ${noun()}. ${verb()}.`,
-
-                // Noun + verb + situation
                 () => `${noun()} ${verb()} when ${situation()}`,
-
-                // Situation + noun
                 () => `remember: ${situation()} means ${noun()}`,
-
-                // Verb + noun
                 () => `${verb()} ${noun()}.`,
-
-                // Noun + noun + verb
                 () => `${noun()} ${noun()}. ${verb()}.`,
-
-                // Situation + verb
                 () => `if ${situation()}, ${verb()}`,
-
-                // Verb + noun + noun
                 () => `${verb()} ${noun()}, not ${noun()}`,
-
-                // Noun + verb + noun
                 () => `${noun()} ${verb()} ${noun()}`,
-
-                // Situation + verb + noun + verb
-                () => `when ${situation()}, ${verb()} ${noun()} and ${verb()}`
-
+                () => `when ${situation()}, ${verb()} ${noun()} and ${verb()}`,
+                () => `you know what they say... ${verb()} ${noun()}, ${verb()} ${noun()}`,
             ];
-
-            if (!nouns.length || !verbs.length || !situations.length) {
-                document.getElementById("generatedText").textContent =
-                    "fill up words-motivational.js first!";
-                return;
-            }
-
             const sentence = randomItem(formats)();
-
             document.getElementById("generatedText").textContent = sentence;
         }
 
@@ -106,7 +81,6 @@
             try {
                 await navigator.clipboard.writeText(text);
                 hint.innerHTML = '<img src="assets/copy.png" alt=""> Copied!';
-
                 setTimeout(() => {
                     hint.innerHTML = '<img src="assets/copy.png" alt=""> Tap to copy';
                 }, 1500);
@@ -193,7 +167,7 @@
                 ctx.fillStyle = "#222034";
                 ctx.font = "bold 48px VT323";
                 ctx.textAlign = "right";
-                ctx.fillText("motivational quotes", width - 45, 100);
+                ctx.fillText("saying generator", width - 45, 100);
 
                 ctx.textAlign = "center";
                 ctx.textBaseline = "middle";
@@ -220,7 +194,7 @@
                 );
 
                 const link = document.createElement("a");
-                link.download = "motivational-quote.png";
+                link.download = "saying-generator.png";
                 link.href = canvas.toDataURL("image/png");
                 link.click();
             };
