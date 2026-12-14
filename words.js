@@ -81,6 +81,11 @@ const verbs = [
     { format1: "deepfry", format2: "deepfry", format3: "deepfry" },
     { format1: "show off", format2: "show off", format3: "show off" },
     { format1: "use", format2: "use", format3: "use" },
+    { format1: "ask", format2: "ask", format3: "ask" },
+    { format1: "roleplay with", format2: "roleplay with", format3: "roleplay with" },
+    { format1: "download", format2: "download", format3: "download" },
+    { format1: "screenshot", format2: "screenshot", format3: "screenshot" },
+    { format1: "play with", format2: "play with", format3: "play with" },
 ];
 // f1 lets [verb] lesbians
 // f2 yeah i [verb] my lesbian
@@ -110,7 +115,6 @@ const nouns = [
     { format1: "chickens", format2: "chicken", format3: "chicken" },
     { format1: "keyboards", format2: "keyboard", format3: "keyboard" },
     { format1: "heated toilet seats", format2: "heated toilet seat", format3: "heated toilet seat" },
-    { format1: "mansions", format2: "mansion", format3: "mansion" },
     { format1: "school bells", format2: "school bell", format3: "school bell" },
     { format1: "price tags", format2: "price tag", format3: "price tag" },
     { format1: "walmarts", format2: "walmart", format3: "walmart" },
@@ -178,6 +182,12 @@ const nouns = [
     { format1: "tung tung tung sahur", format2: "tung tung tung sahur", format3: "tung tung tung sahur" },
     { format1: "guns", format2: "gun", format3: "gun" },
     { format1: "slurs", format2: "slurs", format3: "slurs" },
+    { format1: "butlers", format2: "butler", format3: "butler" },
+    { format1: "halloween candy", format2: "halloween candy", format3: "halloween candy" },
+    { format1: "chatgpt", format2: "chatgpt", format3: "chatgpt" },
+    { format1: "claude", format2: "claude", format3: "claude" },
+    { format1: "c.ai", format2: "c.ai", format3: "c.ai" },
+    { format1: "the white house", format2: "white house", format3: "white house" },
 ];
 
 // f1 lets kill [noun]
