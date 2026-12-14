@@ -50,7 +50,6 @@ button:disabled {
     transform: none;
 }
 
-/* Generated quote and copy hint */
 .generated-container {
     width: 100%;
     max-width: 750px;
@@ -66,6 +65,8 @@ button:disabled {
     gap: 12px;
     box-sizing: border-box;
     padding: 15px 20px;
+
+    flex-shrink: 0;
 }
 
 .generated-container h2 {
@@ -75,12 +76,12 @@ button:disabled {
     overflow-wrap: anywhere;
     word-break: normal;
 
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    display: block;
 
     margin: 0;
     line-height: 1;
+    flex-shrink: 1;
+    min-height: 0;
 }
 
 .copy-hint {
@@ -295,10 +296,6 @@ input:focus {
     transform: scale(1.2, 1.2);
 }
 
-/* =================================
-   MOBILE RESPONSIVENESS
-================================= */
-
 @media (max-width: 600px) {
 
     .main {
@@ -350,6 +347,8 @@ input:focus {
     .generated-container h2 {
         font-size: clamp(27px, 8vw, 36px);
         max-height: 120px;
+        min-height: 0;
+        overflow-y: auto;
     }
 
     .copy-hint {
