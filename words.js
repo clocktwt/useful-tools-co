@@ -1,4 +1,3 @@
-
 const verbs = [
     { format1: "kill", format2: "kill", format3: "kill" },
     { format1: "shower with", format2: "shower with", format3: "shower with" },
