@@ -86,6 +86,9 @@ const verbs = [
     { format1: "download", format2: "download", format3: "download" },
     { format1: "screenshot", format2: "screenshot", format3: "screenshot" },
     { format1: "play with", format2: "play with", format3: "play with" },
+    { format1: "get into a relationship with", format2: "am in a relationship with", format3: "get into a relationship with" },
+    { format1: "abuse", format2: "abuse", format3: "abuse" },
+    { format1: "starve", format2: "starve", format3: "starve" },
 ];
 // f1 lets [verb] lesbians
 // f2 yeah i [verb] my lesbian
