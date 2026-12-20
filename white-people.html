@@ -55,6 +55,14 @@
             <button class="save-button" onclick="saveImage()">Save as image</button>
         </div>
 
+        <label class="evil-option">
+            <input type="checkbox" id="evilWords">
+            <span class="evil-label-text">
+                Enable potentially offensive/evil words.
+                <small class="evil-warning">We are not responsible for off-putting or offensive generations.</small>
+            </span>
+        </label>
+
         <p class="footer">
             ©︎ clocktwt inc. 2026-2026 -
             All rights, lefts, ups and downs reserved
@@ -70,10 +78,17 @@
         }
 
         function randomWord(list, format) {
-            const available = list.filter(word => word[format] !== null);
+            const allowEvil = document.getElementById("evilWords").checked;
+        
+            const available = list.filter(word =>
+                word[format] != null &&
+                (allowEvil || word.evil !== true)
+            );
+        
             if (available.length === 0) {
                 return null;
             }
+        
             return randomItem(available)[format];
         }
         
@@ -102,7 +117,17 @@
             const format = `format${randomItem(enabledFormats)}`;
         
             function getVerb() {
-                const available = verbs.filter(word => word[format] != null);
+                const allowEvil = document.getElementById("evilWords").checked;
+            
+                const available = verbs.filter(word =>
+                    word[format] != null &&
+                    (allowEvil || word.evil !== true)
+                );
+            
+                if (available.length === 0) {
+                    return null;
+                }
+            
                 return randomItem(available);
             }
         
