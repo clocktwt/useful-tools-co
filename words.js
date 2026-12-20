@@ -177,6 +177,7 @@ const verbs = [
     { format1: "throw rocks at", format2: "throw rocks at", format3: "throw rocks at" },
     { format1: "play", format2: "play", format3: "play", secondHalf: "simulator" },
     { format1: "please", format2: "please", format3: "please" },
+    { format1: "rob", format2: "rob", format3: "rob" },
 ];
 // f1 lets [verb] lesbians
 // f2 yeah i [verb] my lesbian
