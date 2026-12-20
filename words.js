@@ -140,6 +140,17 @@ const verbs = [
     { format1: "ride", format2: "ride", format3: "ride" },
     { format1: "plan a", format2: "plan a", format3: "plan a", secondHalf: "themed party" },
     { format1: "kirkify", format2: "kirkify", format3: "kirkify" },
+    { format1: "rape", format2: "rape", format3: "rape", evil: true },
+    { format1: "pin", format2: "pin", format3: "pin", secondHalf: "against a wall" },
+    { format1: "choke", format2: "choke", format3: "choke" },
+    { format1: "crucify", format2: "crucify", format3: "crucify" },
+    { format1: "get turned on by", format2: "get turned on by", format3: "get turned on by" },
+    { format1: "fuck up some", format2: "fuck up", format3: "fuck up" },
+    { format1: "undress", format2: "undress", format3: "undress" },
+    { format1: "address the", format2: null, format3: null, secondHalf: "in the room" },
+    { format1: "google", format2: "google", format3: "google", secondHalf: "r34" },
+    { format1: "finger", format2: "finger", format3: "finger" },
+    { format1: "bomb", format2: "bomb", format3: "bomb" },
 ];
 // f1 lets [verb] lesbians
 // f2 yeah i [verb] my lesbian
@@ -299,6 +310,10 @@ const nouns = [
     { format1: "frutiger aero yams", format2: "frutiger aero yams", format3: "frutiger aero yams" },
     { format1: "charlie kirk", format2: "charlie kirk", format3: "charlie kirk" },
     { format1: "onlyfans", format2: "onlyfans", format3: "onlyfans" },
+    { format1: "femboys", format2: "femboy", format3: "femboy" },
+    { format1: "tomboys", format2: "tomboy", format3: "tomboy" },
+    { format1: "our homies", format2: "homies", format3: "homies" },
+    { format1: "rule34", format2: "rule34", format3: "rule34" },
 ];
 
 // f1 lets kill [noun]
