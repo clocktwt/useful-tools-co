@@ -30,8 +30,6 @@ body {
     display: flex;
     flex-direction: column;
     gap: 2px;
-    font-size: inherit;
-    line-height: 1;
 }
 
 .evil-warning {
