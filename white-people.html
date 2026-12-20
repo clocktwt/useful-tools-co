@@ -82,6 +82,7 @@
                 window.location.href = "horse.html";
                 return;
             }
+        
             const formats = [
                 document.getElementById("format1").checked,
                 document.getElementById("format2").checked,
@@ -99,34 +100,61 @@
             }
         
             const format = `format${randomItem(enabledFormats)}`;
-            const randomVerb = randomWord(verbs, format);
-            const randomNoun = randomWord(nouns, format);
         
-            if (randomVerb === null || randomNoun === null) {
-                document.getElementById("generatedText").textContent =
-                    "not enough words for this format!";
-                return;
+            function getVerb() {
+                const available = verbs.filter(word => word[format] != null);
+                return randomItem(available);
+            }
+        
+            function getNoun() {
+                return randomWord(nouns, format);
             }
         
             let sentence;
         
             if (format === "format1") {
-                const verb2 = randomWord(verbs, format);
-                const noun2 = randomWord(nouns, format);
+                const verb1 = getVerb();
+                const noun1 = getNoun();
+                const verb2 = getVerb();
+                const noun2 = getNoun();
         
-                if (verb2 === null || noun2 === null) {
+                if (!verb1 || !noun1 || !verb2 || !noun2) {
                     document.getElementById("generatedText").textContent =
                         "not enough words for this format!";
                     return;
                 }
-                sentence = `white people be like lets ${randomVerb} ${randomNoun} and ${verb2} ${noun2}`;
+        
+                sentence = `white people be like lets ${verb1.format1} ${noun1} ${verb1.secondHalf || ""} and ${verb2.format1} ${noun2} ${verb2.secondHalf || ""}`;
+        
             } else if (format === "format2") {
-                sentence = `white people be like yeah i ${randomVerb} my ${randomNoun}`;
+                const verb = getVerb();
+                const noun = getNoun();
+        
+                if (!verb || !noun) {
+                    document.getElementById("generatedText").textContent =
+                        "not enough words for this format!";
+                    return;
+                }
+        
+                sentence = `white people be like yeah i ${verb.format2} my ${noun} ${verb.secondHalf || ""}`;
+        
             } else {
-                sentence = `white people be like "${randomVerb} your ${randomNoun}"`;
+                const verb = getVerb();
+                const noun = getNoun();
+        
+                if (!verb || !noun) {
+                    document.getElementById("generatedText").textContent =
+                        "not enough words for this format!";
+                    return;
+                }
+        
+                sentence = `white people be like "${verb.format3} your ${noun} ${verb.secondHalf || ""}"`;
             }
-            document.getElementById("generatedText").textContent = sentence;
+        
+            document.getElementById("generatedText").textContent =
+                sentence.replace(/\s+/g, " ").trim();
         }
+
 
         async function copyText() {
             const text = document.getElementById("generatedText").textContent;
