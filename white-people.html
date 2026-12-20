@@ -96,7 +96,11 @@
         }
         
         function generateText() {
-            if (Math.random() < 0.0005) {
+
+            const evilMode = document.getElementById("evilWords").checked;
+            const horseChance = evilMode ? 0.00067 : 0.0005;
+            
+            if (Math.random() < horseChance) {
                 window.location.href = "horse.html";
                 return;
             }
