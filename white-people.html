@@ -137,48 +137,52 @@
             function getNoun() {
                 return randomWord(nouns, format);
             }
-        
+            
+            function getSecondHalf(verb) {
+                return verb.secondHalf ? ` ${verb.secondHalf}` : "";
+            }
+            
             let sentence;
-        
+            
             if (format === "format1") {
                 const verb1 = getVerb();
                 const noun1 = getNoun();
                 const verb2 = getVerb();
                 const noun2 = getNoun();
-        
+            
                 if (!verb1 || !noun1 || !verb2 || !noun2) {
                     document.getElementById("generatedText").textContent =
                         "not enough words for this format!";
                     return;
                 }
-        
-                sentence = `white people be like lets ${verb1.format1} ${noun1} ${verb1.secondHalf || ""} and ${verb2.format1} ${noun2} ${verb2.secondHalf || ""}`;
-        
+            
+                sentence = `white people be like lets ${verb1.format1} ${noun1}${getSecondHalf(verb1)} and ${verb2.format1} ${noun2}${getSecondHalf(verb2)}`;
+            
             } else if (format === "format2") {
                 const verb = getVerb();
                 const noun = getNoun();
-        
+            
                 if (!verb || !noun) {
                     document.getElementById("generatedText").textContent =
                         "not enough words for this format!";
                     return;
                 }
-        
-                sentence = `white people be like yeah i ${verb.format2} my ${noun} ${verb.secondHalf || ""}`;
-        
+            
+                sentence = `white people be like yeah i ${verb.format2} my ${noun}${getSecondHalf(verb)}`;
+            
             } else {
                 const verb = getVerb();
                 const noun = getNoun();
-        
+            
                 if (!verb || !noun) {
                     document.getElementById("generatedText").textContent =
                         "not enough words for this format!";
                     return;
                 }
-        
-                sentence = `white people be like "${verb.format3} your ${noun} ${verb.secondHalf || ""}"`;
+            
+                sentence = `white people be like "${verb.format3} your ${noun}${getSecondHalf(verb)}"`;
             }
-        
+            
             document.getElementById("generatedText").textContent =
                 sentence.replace(/\s+/g, " ").trim();
         }
