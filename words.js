@@ -104,6 +104,20 @@ const verbs = [
     { format1: "stroke our shi to", format2: "stroke my shi to", format3: "stroke yo shi to" },
     { format1: "fly into", format2: "fly into", format3: "fly into" },
     { format1: "blame", format2: "blame", format3: "blame" },
+    { format1: "shove", format2: "shove", format3: "shove", secondHalf: "up my ass" },
+    { format1: "glaze", format2: "glaze", format3: "glaze" },
+    { format1: "praise", format2: "praise", format3: "praise" },
+    { format1: "worship", format2: "worship", format3: "worship" },
+    { format1: "say diddy stuff to", format2: "say diddy stuff to", format3: "say diddy stuff to" },
+    { format1: "dismember", format2: "dismember", format3: "dismember" },
+    { format1: "gut", format2: "gut", format3: "gut" },
+    { format1: "protest", format2: "protest", format3: "protest" },
+    { format1: "join", format2: "join", format3: "join", secondHalf: "twt" },
+    { format1: "cancel", format2: "cancel", format3: "cancel", secondHalf: "on twitter" },
+    { format1: "cancel", format2: "cancel", format3: "cancel", secondHalf: "on ifunny" },
+    { format1: "cancel", format2: "cancel", format3: "cancel", secondHalf: "on google giggles" },
+    { format1: "cancel", format2: "cancel", format3: "cancel", secondHalf: "on youtube" },
+    { format1: "cancel", format2: "cancel", format3: "cancel", secondHalf: "on threads" },
 ];
 // f1 lets [verb] lesbians
 // f2 yeah i [verb] my lesbian
@@ -224,6 +238,10 @@ const nouns = [
     { format1: "towers", format2: "towers", format3: "towers" },
     { format1: "my ex", format2: "ex", format3: "ex" },
     { format1: "your ex", format2: null, format3: null },
+    { format1: "diddy", format2: "diddy", format3: "diddy" },
+    { format1: "french people", format2: "french people", format3: "french person" },
+    { format1: "british people", format2: "british people", format3: "british person" },
+    { format1: "smut", format2: "smut", format3: "smut" },
 ];
 
 // f1 lets kill [noun]
