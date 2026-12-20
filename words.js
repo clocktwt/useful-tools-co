@@ -1,5 +1,6 @@
 const verbs = [
     { format1: "kill", format2: "kill", format3: "kill" },
+    { format1: "kill", format2: "kill", format3: "kill", secondHalf: "with hammers" },
     { format1: "shower with", format2: "shower with", format3: "shower with" },
     { format1: "bathe", format2: "bathe", format3: "bathe" },
     { format1: "raise", format2: "raise", format3: "raise" },
@@ -101,7 +102,7 @@ const verbs = [
     { format1: "pirate", format2: "pirate", format3: "pirate" },
     { format1: "impregnate", format2: "impregnate", format3: "impregnate", evil: true },
     { format1: "give up on", format2: "give up on", format3: "give up on" },
-    { format1: "stroke our shi to", format2: "stroke my shi to", format3: "stroke yo shi to" },
+    { format1: "stroke our shit to", format2: "stroke my shit to", format3: "stroke yo shit to" },
     { format1: "fly into", format2: "fly into", format3: "fly into" },
     { format1: "blame", format2: "blame", format3: "blame" },
     { format1: "shove", format2: "shove", format3: "shove", secondHalf: "up my ass" },
@@ -121,6 +122,7 @@ const verbs = [
     { format1: "poop on", format2: "poop on", format3: "poop on" },
     { format1: "pee on", format2: "pee on", format3: "pee on" },
     { format1: "cum on", format2: "cum on", format3: "cum on", evil: true},
+    { format1: "cum to", format2: "cum to", format3: "cum to", evil: true},
     { format1: "fetishize", format2: "fetishize", format3: "fetishize" },
     { format1: "marry", format2: "marry", format3: "marry" },
     { format1: "make out with", format2: "make out with", format3: "make out with" },
@@ -137,6 +139,7 @@ const verbs = [
     { format1: "listen to", format2: "listen to", format3: "listen to", secondHalf: "asmr" },
     { format1: "ride", format2: "ride", format3: "ride" },
     { format1: "plan a", format2: "plan a", format3: "plan a", secondHalf: "themed party" },
+    { format1: "kirkify", format2: "kirkify", format3: "kirkify" },
 ];
 // f1 lets [verb] lesbians
 // f2 yeah i [verb] my lesbian
@@ -144,7 +147,7 @@ const verbs = [
 
 
 const nouns = [
-    { format1: "families with hammers", format2: "family with hammers", format3: "family with hammers" },
+    { format1: "families", format2: "family", format3: "family" },
     { format1: "horses", format2: "horse", format3: "horse" },
     { format1: "hammers", format2: "hammers", format3: "hammer" },
     { format1: "penises", format2: "penis", format3: "penis" },
@@ -167,8 +170,6 @@ const nouns = [
     { format1: "chickens", format2: "chicken", format3: "chicken" },
     { format1: "keyboards", format2: "keyboard", format3: "keyboard" },
     { format1: "heated toilet seats", format2: "heated toilet seat", format3: "heated toilet seat" },
-    { format1: "school bells", format2: "school bell", format3: "school bell" },
-    { format1: "price tags", format2: "price tag", format3: "price tag" },
     { format1: "walmarts", format2: "walmart", format3: "walmart" },
     { format1: "drawings", format2: "drawings", format3: "drawings" },
     { format1: "food", format2: "food", format3: "food" },
@@ -211,7 +212,6 @@ const nouns = [
     { format1: "it", format2: null, format3: null },
     { format1: "twinks", format2: "twink", format3: "local twink" },
     { format1: "yourself", format2: "self", format3: "self" },
-    { format1: "a dark cave", format2: "dark caves", format3: "dark cave" },
     { format1: "genders", format2: "gender", format3: "gender" },
     { format1: "gay people", format2: "gay", format3: "gay" },
     { format1: "bisexuals", format2: "bisexual", format3: "bisexuals" },
@@ -235,7 +235,7 @@ const nouns = [
     { format1: "chatgpt", format2: "chatgpt", format3: "chatgpt" },
     { format1: "claude", format2: "claude", format3: "claude" },
     { format1: "c.ai", format2: "c.ai", format3: "c.ai" },
-    { format1: "the white house", format2: "white house", format3: "white house" },
+    { format1: "white house", format2: "white house", format3: "white house" },
     { format1: "my life savings", format2: "life savings", format3: "life savings" },
     { format1: "ao3", format2: "ao3", format3: "ao3" },
     { format1: "e621", format2: "e621", format3: "e621" },
@@ -269,7 +269,7 @@ const nouns = [
     { format1: "smut", format2: "smut", format3: "smut" },
     { format1: "minors", format2: "minor", format3: "minor", evil: true },
     { format1: "kids", format2: "kids", format3: "kids", evil: true },
-    { format1: "american", format2: "americans", format3: "american", },
+    { format1: "americans", format2: "americans", format3: "americans", },
     { format1: "sluts", format2: "sluts", format3: "sluts" },
     { format1: "the internet", format2: "internet", format3: "internet" },
     { format1: "opsec", format2: "opsec", format3: "opsec" },
@@ -288,6 +288,16 @@ const nouns = [
     { format1: "my piss", format2: "piss", format3: "piss" },
     { format1: "my shit", format2: "shit", format3: "shit" },
     { format1: "some beer", format2: "beer", format3: "beer" },
+    { format1: "w faps", format2: "w faps", format3: "w faps" },
+    { format1: "foids", format2: "foid", format3: "foid" },
+    { format1: "moids", format2: "moid", format3: "moid" },
+    { format1: "incels", format2: "incel", format3: "incel" },
+    { format1: "femcels", format2: "femcel", format3: "femcel" },
+    { format1: "verity", format2: "verity", format3: "verity" },
+    { format1: "verity yams", format2: "verity yams", format3: "verity yams" },
+    { format1: "frutiger aero", format2: "frutiger aero", format3: "frutiger aero" },
+    { format1: "frutiger aero yams", format2: "frutiger aero yams", format3: "frutiger aero yams" },
+    { format1: "charlie kirk", format2: "charlie kirk", format3: "charlie kirk" },
 ];
 
 // f1 lets kill [noun]
