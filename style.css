@@ -23,6 +23,22 @@ body {
         inset -7px 0 0 #777777;
 }
 
+.evil-option {
+    align-items: flex-start !important;
+}
+
+.evil-label-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.evil-warning {
+    font-size: 18px;
+    color: #999999;
+    line-height: 1.1;
+}
+
 .back-button {
     align-self: flex-start;
     display: inline-flex;
