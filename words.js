@@ -298,6 +298,7 @@ const nouns = [
     { format1: "frutiger aero", format2: "frutiger aero", format3: "frutiger aero" },
     { format1: "frutiger aero yams", format2: "frutiger aero yams", format3: "frutiger aero yams" },
     { format1: "charlie kirk", format2: "charlie kirk", format3: "charlie kirk" },
+    { format1: "onlyfans", format2: "onlyfans", format3: "onlyfans" },
 ];
 
 // f1 lets kill [noun]
